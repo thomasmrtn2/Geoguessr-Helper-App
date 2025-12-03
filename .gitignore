@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Environnements ---
+.env
+venv/
+.venv/
+
+# --- OS / IDE ---
+.ipynb_checkpoints/
+.DS_Store
+
+# --- Données sensibles / non versionnées ---
+app/test.py
+app/test2.py
+
+# --- Fichiers de test ---
+test/
+
+# --- Fichiers Docker ---
+docker/
+
+
+# Données brutes GeoGuessr (ne pas versionner)
+data_raw/
+
+# Données calculées (perso, dépendantes des utilisateurs)
+data_processed/
+
+# CSV ou fichiers temporaires
+*.csv
+
+# --- Géoboundaries (IGNORER intégralement, sauf si on garde 1 petit fichier) ---
+data_raw/geoboundaries/
+
+# Option si tu veux garder *uniquement* adm0.geojson :
+# !data_raw/geoboundaries/adm0.geojson
+
+# --- Docker volumes ---
+docker-data/
